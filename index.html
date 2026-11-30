@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Cloud Security Engineer — Guia do Exame (PT-BR)</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: #222; max-width: 900px; margin: 36px auto; padding: 0 22px; }
+    header { border-bottom: 2px solid #4285f4; margin-bottom: 26px; padding-bottom: 14px; }
+    h1 { color: #174ea6; font-size: 1.9rem; margin-bottom: 4px; }
+    h2 { color: #174ea6; margin-top: 30px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+    h3 { color: #333; margin-top: 22px; margin-bottom: 8px; }
+    .intro { background: #f4f7fb; border-left: 4px solid #4285f4; padding: 14px 18px; margin: 18px 0; }
+    .weight { color: #555; font-weight: normal; font-size: 0.95em; }
+    ul { padding-left: 24px; }
+    li { margin: 7px 0; }
+    footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid #ddd; color: #666; font-size: .9rem; }
+    @media print { body { margin: 15mm auto; } h2, h3 { break-after: avoid; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Professional Cloud Security Engineer</h1>
+    <div>Guia do exame de certificação — Tradução para português brasileiro</div>
+  </header>
+
+
+  <div class="intro">
+    Um Engenheiro de Segurança em Nuvem permite que as organizações projetem e implementem cargas de trabalho e infraestrutura seguras no Google Cloud. Com conhecimento das melhores práticas de segurança e dos requisitos do setor, esse profissional projeta, desenvolve e gerencia soluções seguras usando tecnologias de segurança do Google. É proficiente em Gerenciamento de Identidade e Acesso, definição de hierarquia de recursos e políticas, uso de tecnologias do Google Cloud para proteção de dados, configuração de defesas de segurança de rede, monitoramento de ambientes em busca de ameaças, configuração de automação de segurança, proteção de cargas de trabalho de IA, segurança da cadeia de suprimentos de software e aplicação de controles regulatórios.
+  </div>
+
+
+  <h2>Seção 1: Configuração de acesso <span class="weight">(~25% do exame)</span></h2>
+  <h3>1.1 Gerenciamento do Cloud Identity</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Configurar o Google Cloud Directory Sync e implementar logon único (SSO) com um provedor de identidade de terceiros.</li>
+    <li>Gerenciar uma conta de superadministrador.</li>
+    <li>Automatizar o processo de gerenciamento do ciclo de vida dos usuários.</li>
+    <li>Administrar contas de usuários e grupos por meio de programação.</li>
+    <li>Configurar a Workforce Identity Federation.</li>
+  </ul>
+
+  <h3>1.2 Gerenciamento de contas de serviço</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Proteger e manter seguras as contas de serviço, incluindo as contas de serviço padrão.</li>
+    <li>Identificar situações que exigem o uso de contas de serviço.</li>
+    <li>Criar, desativar e autorizar contas de serviço.</li>
+    <li>Proteger, auditar e mitigar o uso de chaves de contas de serviço.</li>
+    <li>Gerenciar e criar credenciais de curta duração.</li>
+    <li>Configurar a Workload Identity Federation.</li>
+    <li>Gerenciar a impersonação de contas de serviço.</li>
+  </ul>
+
+  <h3>1.3 Gerenciamento da autenticação</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Criar políticas de senha e gerenciamento de sessão para contas de usuário.</li>
+    <li>Configurar Security Assertion Markup Language (SAML) e OAuth.</li>
+    <li>Configurar e aplicar a verificação em duas etapas.</li>
+  </ul>
+
+  <h3>1.4 Gerenciamento e implementação de controles de autorização</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Gerenciar funções privilegiadas e segregação de funções com papéis e permissões do Identity and Access Management (IAM).</li>
+    <li>Gerenciar permissões do IAM e de listas de controle de acesso (ACL).</li>
+    <li>Conceder permissões a diferentes tipos de identidades usando condições do IAM e políticas de negação (IAM deny policies).</li>
+    <li>Definir controles de acesso nos níveis de organização, pasta, projeto e recurso, seguindo o princípio do menor privilégio.</li>
+    <li>Configurar o Access Context Manager.</li>
+    <li>Aplicar o Policy Intelligence.</li>
+    <li>Gerenciar permissões por meio de grupos.</li>
+    <li>Identificar casos de uso e configurar o Privileged Access Manager.</li>
+  </ul>
+
+  <h3>1.5 Definição da hierarquia de recursos</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Gerenciar pastas e projetos em grande escala.</li>
+    <li>Gerenciar políticas organizacionais predefinidas ou personalizadas para a organização, pastas e projetos.</li>
+    <li>Usar a hierarquia de recursos para controle de acesso e herança de permissões.</li>
+  </ul>
+
+  <h2>Seção 2: Proteção das comunicações e estabelecimento de controles de perímetro <span class="weight">(~22% do exame)</span></h2>
+  <h3>2.1 Projetar e configurar segurança de perímetro</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Configurar controles de perímetro de rede (por exemplo, regras e políticas do Cloud Next Generation Firewall [Cloud NGFW], Identity-Aware Proxy [IAP], balanceadores de carga e Certificate Authority Service).</li>
+    <li>Configurar inspeção na camada de aplicação no Cloud NGFW (por exemplo, camada 7).</li>
+    <li>Diferenciar endereçamento IP privado e público.</li>
+    <li>Configurar firewalls de aplicações web (por exemplo, Google Cloud Armor).</li>
+    <li>Implantar o Secure Web Proxy.</li>
+    <li>Configurar definições de segurança do Cloud DNS.</li>
+    <li>Monitorar continuamente e restringir as APIs configuradas.</li>
+  </ul>
+
+  <h3>2.2 Configuração de segmentação de perímetro</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Configurar as propriedades de segurança de uma rede VPC, VPC Peering, Shared VPC e regras de firewall.</li>
+    <li>Configurar isolamento de rede e encapsulamento de dados para aplicações de várias camadas (N-tier).</li>
+    <li>Identificar casos de uso e configurar o VPC Service Controls.</li>
+  </ul>
+
+  <h3>2.3 Estabelecimento de conectividade privada</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Projetar e configurar conectividade privada entre redes VPC e projetos do Google Cloud (Shared VPC, VPC Peering e Private Google Access para hosts locais/on-premises).</li>
+    <li>Projetar e configurar conectividade privada e criptografia entre data centers e redes VPC (por exemplo, HA VPN e Cloud Interconnect).</li>
+    <li>Estabelecer conectividade privada entre VPC e APIs do Google (Private Google Access, Private Google Access para hosts on-premises, Restricted Google Access e Private Service Connect).</li>
+    <li>Usar o Cloud NAT para habilitar tráfego de saída.</li>
+  </ul>
+
+  <h2>Seção 3: Garantia da proteção de dados <span class="weight">(~23% do exame)</span></h2>
+  <h3>3.1 Proteção de dados sensíveis e prevenção contra perda de dados</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Configurar o Sensitive Data Protection (SDP), por exemplo, descobrir e mascarar informações de identificação pessoal (PII), configurar pseudonimização e criptografia que preserve o formato.</li>
+    <li>Restringir o acesso aos serviços de dados do Google Cloud (por exemplo, BigQuery, Cloud Storage e bancos de dados Cloud SQL).</li>
+    <li>Proteger segredos usando o Secret Manager.</li>
+    <li>Proteger e gerenciar metadados de instâncias de computação.</li>
+  </ul>
+
+  <h3>3.2 Gerenciamento de criptografia em repouso, em trânsito e em uso</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Identificar casos de uso para criptografia padrão do Google, chaves de criptografia gerenciadas pelo cliente (CMEK) e Cloud External Key Manager (EKM).</li>
+    <li>Determinar quando utilizar chaves de software e de hardware.</li>
+    <li>Criar e gerenciar chaves de criptografia para CMEK e EKM (por exemplo, rotação e revogação de chaves e importação de chaves).</li>
+    <li>Aplicar métodos de criptografia a diferentes casos de uso.</li>
+    <li>Configurar políticas de ciclo de vida de objetos no Cloud Storage.</li>
+    <li>Habilitar Confidential Computing.</li>
+  </ul>
+
+  <h3>3.3 Proteção de cargas de trabalho de IA</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Implementar controles de segurança e privacidade em sistemas de IA/ML para proteger contra exploração não intencional de dados ou modelos.</li>
+    <li>Determinar requisitos de segurança para modelos de treinamento hospedados em IaaS e PaaS.</li>
+    <li>Implementar controles de segurança para o Gemini Enterprise Agent Platform.</li>
+  </ul>
+
+  <h2>Seção 4: Gerenciamento de operações <span class="weight">(~19% do exame)</span></h2>
+  <h3>4.1 Automação da segurança de infraestrutura e aplicações</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Automatizar a análise de vulnerabilidades e exposições comuns (CVEs) por meio de um pipeline de integração e entrega contínuas (CI/CD).</li>
+    <li>Configurar o Binary Authorization para proteger clusters GKE ou o Cloud Run.</li>
+    <li>Automatizar a criação de máquinas virtuais e imagens de contêineres (por exemplo, hardening, manutenção e gerenciamento de patches de VMs).</li>
+    <li>Gerenciar políticas e detectar desvios de configuração em escala (por exemplo, gerenciamento da postura de segurança em nuvem, políticas organizacionais personalizadas e módulos personalizados para Security Health Analytics).</li>
+  </ul>
+
+  <h3>4.2 Configuração de registros, monitoramento e detecção</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Configurar e analisar registros de rede (Cloud Next Generation Firewall [Cloud NGFW], registros de fluxo da VPC, Packet Mirroring, Cloud Intrusion Detection System [Cloud IDS] e Log Analytics).</li>
+    <li>Projetar uma estratégia eficaz de logging.</li>
+    <li>Registrar, monitorar, responder e remediar incidentes de segurança.</li>
+    <li>Projetar acesso seguro aos registros.</li>
+    <li>Exportar registros para sistemas de segurança externos.</li>
+    <li>Configurar e analisar Google Cloud Audit Logs e registros de acesso a dados.</li>
+    <li>Configurar exportações de logs (log sinks e sinks agregados).</li>
+    <li>Configurar e monitorar o Security Command Center.</li>
+  </ul>
+
+  <h2>Seção 5: Suporte aos requisitos de conformidade <span class="weight">(~11% do exame)</span></h2>
+  <h3>5.1 Atendimento aos requisitos regulatórios e de padrões do setor para nuvem</h3>
+  <p>Considere os seguintes aspectos:</p>
+  <ul>
+    <li>Determinar as necessidades técnicas relacionadas a computação, dados, redes e armazenamento.</li>
+    <li>Avaliar o modelo de responsabilidade compartilhada.</li>
+    <li>Configurar controles de segurança em ambientes de nuvem para atender aos requisitos de conformidade (por exemplo, Assured Workloads, políticas organizacionais, Access Transparency, Access Approval e regionalização de dados e serviços).</li>
+    <li>Determinar quais partes do ambiente Google Cloud estão abrangidas pelo escopo da conformidade regulatória.</li>
+    <li>Mapear requisitos de conformidade para serviços do Google Cloud e controles de segurança (por exemplo, segmentação de rede e acesso e cobertura de registros de auditoria).</li>
+  </ul>
+
+  <footer>
+    Tradução livre para fins de estudo. Os nomes oficiais dos produtos e recursos do Google Cloud foram mantidos em inglês quando apropriado. Documento de referência: <a href="https://services.google.com/fh/files/misc/professional_cloud_security_engineer_exam_guide_english.pdf" target="_blank" rel="noopener noreferrer">Professional Cloud Security Engineer Exam Guide (PDF oficial)</a>.
+  </footer>
+</body>
+</html>
